@@ -6,12 +6,12 @@
     "slug": "eosc-performance",
     "status": "down",
     "uptime": "89.85%",
-    "uptimeDay": "43.57%",
-    "uptimeWeek": "14.88%",
+    "uptimeDay": "38.30%",
+    "uptimeWeek": "13.60%",
     "uptimeMonth": "7.53%",
-    "uptimeYear": "44.09%",
+    "uptimeYear": "44.06%",
     "time": 1581,
-    "timeDay": 2084,
+    "timeDay": 1940,
     "timeWeek": 2097,
     "timeMonth": 1985,
     "timeYear": 1610,
@@ -223,7 +223,7 @@
       "2026-11-28": 915,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
-      "2026-11-29": 123
+      "2026-11-29": 252
     }
   },
   {
