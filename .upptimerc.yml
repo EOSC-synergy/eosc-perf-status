@@ -6,8 +6,13 @@ repo: eosc-perf-status # Your GitHub repository name
 sites:
   - name: eosc-performance
     url: https://performance.services.fedcloud.eu
+    type: globalping
+    location: Western Europe
+  
   - name: eosc-perf-dev
     url: https://perf.test.fedcloud.eu
+    type: globalping
+    location: Western Europe
 assignees: # Users to assign downtime issues (optional)
   - vykozlov
   - BorjaEst
