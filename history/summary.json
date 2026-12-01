@@ -4,17 +4,17 @@
     "url": "https://performance.services.fedcloud.eu",
     "icon": "https://icons.duckduckgo.com/ip3/performance.services.fedcloud.eu.ico",
     "slug": "eosc-performance",
-    "status": "up",
-    "uptime": "89.77%",
-    "uptimeDay": "0.03%",
-    "uptimeWeek": "11.17%",
-    "uptimeMonth": "7.53%",
+    "status": "down",
+    "uptime": "89.78%",
+    "uptimeDay": "52.90%",
+    "uptimeWeek": "18.72%",
+    "uptimeMonth": "11.57%",
     "uptimeYear": "43.60%",
-    "time": 1586,
+    "time": 1585,
     "timeDay": 2210,
     "timeWeek": 2125,
-    "timeMonth": 2005,
-    "timeYear": 1615,
+    "timeMonth": 2053,
+    "timeYear": 1619,
     "dailyMinutesDown": {
       "2026-11-01": 1006,
       "2026-10-31": 1440,
@@ -224,7 +224,8 @@
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-29": 1338,
-      "2026-11-30": 1343
+      "2026-11-30": 1343,
+      "2026-12-01": 5
     }
   },
   {
