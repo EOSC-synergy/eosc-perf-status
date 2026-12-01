@@ -8,11 +8,13 @@ sites:
     url: https://performance.services.fedcloud.eu
     type: globalping
     location: Western Europe
+    maxResponseTime: 30000
   
-  - name: eosc-perf-dev
-    url: https://perf.test.fedcloud.eu
-    type: globalping
-    location: Western Europe
+  # the site is removed, vykozlov@2026-12-01 
+  #- name: eosc-perf-dev
+  #  url: https://perf.test.fedcloud.eu
+  #  type: globalping
+  #  location: Western Europe
 assignees: # Users to assign downtime issues (optional)
   - vykozlov
   - BorjaEst
